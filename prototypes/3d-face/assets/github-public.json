@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "source": "https://github-contributions-api.jogruber.de/v4/rrwwee?y=last",
   "profile": "https://github.com/rrwwee",
-  "refreshAttemptedAt": "2026-12-09T23:30:20.298Z",
+  "refreshAttemptedAt": "2026-12-11T01:38:51.942Z",
   "refreshStatus": "ok",
   "lastSuccessful": {
-    "fetchedAt": "2026-12-09T23:30:20.298Z",
-    "throughDate": "2026-12-09",
+    "fetchedAt": "2026-12-11T01:38:51.942Z",
+    "throughDate": "2026-12-11",
     "days": [
       {
         "date": "2025-12-07",
@@ -1478,6 +1478,14 @@
       },
       {
         "date": "2026-12-09",
+        "count": 0
+      },
+      {
+        "date": "2026-12-10",
+        "count": 0
+      },
+      {
+        "date": "2026-12-11",
         "count": 0
       }
     ]
