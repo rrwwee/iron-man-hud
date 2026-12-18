@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "https://github-contributions-api.jogruber.de/v4/rrwwee?y=last",
   "profile": "https://github.com/rrwwee",
-  "refreshAttemptedAt": "2026-12-17T15:10:38.629Z",
-  "refreshStatus": "ok",
+  "refreshAttemptedAt": "2026-12-18T15:05:52.893Z",
+  "refreshStatus": "failed",
   "lastSuccessful": {
     "fetchedAt": "2026-12-17T15:10:38.629Z",
     "throughDate": "2026-12-17",
